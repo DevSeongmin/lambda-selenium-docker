@@ -1,0 +1,6 @@
+selenium
+python-dotenv
+urllib3==1.26.20
+boto3==1.41.5
+requests==2.32.5
+pytz
